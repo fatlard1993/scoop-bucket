@@ -1,0 +1,32 @@
+{
+	"version": "0.4.8",
+	"description": "A Minecraft launcher built around the people who make mods",
+	"homepage": "https://github.com/fatlard1993/ender-launcher",
+	"license": "MIT",
+	"architecture": {
+		"64bit": {
+			"url": "https://github.com/fatlard1993/ender-launcher/releases/download/v0.4.8/ender-windows-x64.exe#/ender.exe",
+			"hash": "d44d2bd737c67a7f7e3b590c86f9338a14b0b3bad5956a600e7796309fd03c16"
+		}
+	},
+	"bin": "ender.exe",
+	"shortcuts": [
+		[
+			"ender.exe",
+			"Ender",
+			"web --until-idle"
+		]
+	],
+	"checkver": "github",
+	"autoupdate": {
+		"architecture": {
+			"64bit": {
+				"url": "https://github.com/fatlard1993/ender-launcher/releases/download/v$version/ender-windows-x64.exe#/ender.exe"
+			}
+		},
+		"hash": {
+			"url": "https://github.com/fatlard1993/ender-launcher/releases/download/v$version/SHA256SUMS",
+			"regex": "$sha256\\s+ender-windows-x64.exe"
+		}
+	}
+}

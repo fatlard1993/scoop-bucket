@@ -1,12 +1,12 @@
 {
-	"version": "0.5.3",
+	"version": "0.5.4",
 	"description": "A Minecraft launcher built around the people who make mods",
 	"homepage": "https://github.com/fatlard1993/ender-launcher",
 	"license": "MIT",
 	"architecture": {
 		"64bit": {
-			"url": "https://github.com/fatlard1993/ender-launcher/releases/download/v0.5.3/ender-windows-x64.exe#/ender.exe",
-			"hash": "3a97452c9efe92b002f91279955dea03680f546cf7d408b2265ddc8c46509912"
+			"url": "https://github.com/fatlard1993/ender-launcher/releases/download/v0.5.4/ender-windows-x64.exe#/ender.exe",
+			"hash": "f6703a8fd94579a2ff2d45605480a6e8b916e5faf4db2f3f67c840e90f60f5a3"
 		}
 	},
 	"bin": "ender.exe",
